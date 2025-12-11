@@ -1,0 +1,70 @@
+/* css/estilo.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --hyperx-red: #E31837; /* Vermelho oficial aproximado */
+    --dark-bg: #494949;    /* Cinza escuro das imagens */
+    --darker-bg: #1a1a1a;  /* Rodapé e Navbar */
+    --text-color: #ffffff;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Títulos em Vermelho HyperX */
+h1, h2, h3, h4, h5, h6, .text-highlight {
+    color: var(--hyperx-red) !important;
+    font-weight: bold;
+}
+
+/* Navbar Customizada */
+.navbar {
+    background-color: var(--darker-bg) !important;
+}
+.navbar-brand {
+    color: var(--hyperx-red) !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.nav-link {
+    color: white !important;
+}
+.nav-link:hover {
+    color: var(--hyperx-red) !important;
+}
+
+/* Botões Customizados */
+.btn-hyperx {
+    background-color: var(--hyperx-red);
+    color: white;
+    border: none;
+}
+.btn-hyperx:hover {
+    background-color: #c1122e;
+    color: rgb(145, 60, 60);
+}
+
+/* Footer */
+footer {
+    background-color: var(--darker-bg);
+    padding: 20px 0;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* Ajustes para imagens */
+.img-destaque {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Cards de Produtos (Fundo escuro para destacar no cinza) */
+.card {
+    background-color: #222;
+    border: 1px solid #ffffff;
+    color: white;
+}
